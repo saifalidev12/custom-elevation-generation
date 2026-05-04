@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+.claude/
+
+# Build / dist
+build/
+dist/
+*.whl
+
+# Local env / secrets
+.env
+.env.local
+
+# Generated outputs (per-section-line plots & CSVs) and any CSV files.
+outputs/
+*.csv
+
+# Spec PDF (kept locally for reference, not part of the code submission)
+Custom Elevation Generation.pdf
